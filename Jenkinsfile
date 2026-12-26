@@ -1,11 +1,10 @@
-cat << 'EOF' > Jenkinsfile
 pipeline {
     agent any
 
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com'
+                git branch: 'main', url: 'https://github.com/Afreen0921/Hello-world.git'
             }
         }
 
@@ -22,4 +21,3 @@ pipeline {
         }
     }
 }
-EOF
